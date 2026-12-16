@@ -1,0 +1,15 @@
+---
+services:
+  s-and-box:
+    platform: linux/amd64
+    image: indifferentbroccoli/s-and-box-server-docker
+    restart: unless-stopped
+    container_name: s-and-box
+    stop_grace_period: 30s
+    ports:
+      - 27015:27015/udp
+      - 27016:27016/udp
+    env_file:
+      - .env
+    volumes:
+      - ./server-files:/data/server-files
