@@ -51,7 +51,7 @@ shutdown() {
 }
 trap shutdown TERM INT
 
-./start.sh &
+./start.sh <&3 &
 SERVER_PID=$!
 
 wait "$SERVER_PID"
