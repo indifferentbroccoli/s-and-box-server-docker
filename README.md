@@ -80,6 +80,7 @@ docker run -d \
 | GAME_MAP                  | facepunch.flatgrass                                   | Game map that loads on server startup, defaults to facepunch's flatgrass map.                                                                              |
 | SERVER_PORT                           | 27015                                   | Server port used to connect to the server.                                                                                                                                             |
 | QUERY_PORT       | 27016                                          | Query port used to show the server in the browser.                                                     |
+| MAX_PLAYERS      |                                                | Optional. Maximum number of players. Leave empty to use the game package's default.                   |
 | WORKSHOP_IDS                 |                                                | Downloads workshop items provided. Comma Seperated e.g. WORKSHOP_IDS=3832911306,3855248456                                                                                                       |
 | WORKSHOP_COLLECTION   |                                        | Downloads all workshop items in the given collection.   |
 | STEAM_BRANCH      | public                                     | Steam branch to install                                                       |

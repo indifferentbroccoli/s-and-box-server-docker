@@ -51,6 +51,6 @@ STOPSIGNAL SIGTERM
 
 
 HEALTHCHECK --start-period=5m \
-    CMD pgrep -f "sbox-server" > /dev/null || exit 1
+    CMD pgrep -x sbox-server > /dev/null || exit 1
 
 ENTRYPOINT ["/home/steam/server/init.sh"]
